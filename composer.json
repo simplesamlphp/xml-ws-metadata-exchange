@@ -1,4 +1,5 @@
 {
+    "minimum-stability": "dev",
     "name": "simplesamlphp/xml-ws-metadata-exchange",
     "description": "Web Services Metadata Exchange library from SimpleSAMLphp",
     "type": "simplesamlphp-xmlprovider",
@@ -14,11 +15,11 @@
         "ext-dom": "*",
 
         "simplesamlphp/assert": "~3.0",
-        "simplesamlphp/xml-common": "~3.0"
+        "simplesamlphp/xml-common": "dev-bugfix/no-normalization"
     },
     "require-dev": {
         "simplesamlphp/simplesamlphp-test-framework": "~2.0",
-        "simplesamlphp/xml-ws-addressing": "~2.0"
+        "simplesamlphp/xml-ws-addressing": "dev-bugfix/no-normalization"
     },
     "autoload": {
         "psr-4": {
