@@ -14,12 +14,12 @@
         "php": "^8.5",
         "ext-dom": "*",
 
-        "simplesamlphp/assert": "~3.0",
-        "simplesamlphp/xml-common": "dev-bugfix/no-normalization"
+        "simplesamlphp/assert": "^3.0",
+        "simplesamlphp/xml-common": "^3.3"
     },
     "require-dev": {
-        "simplesamlphp/simplesamlphp-test-framework": "~2.0",
-        "simplesamlphp/xml-ws-addressing": "dev-bugfix/no-normalization"
+        "simplesamlphp/simplesamlphp-test-framework": "^2.0",
+        "simplesamlphp/xml-ws-addressing": "^2.0"
     },
     "autoload": {
         "psr-4": {
